@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.png" alt="Momina Asif — Web Developer" width="100%" />
+<img src="https://raw.githubusercontent.com/mominabukhari/mominabukhari/main/assets/header.png" alt="Momina Asif — Web Developer" width="100%" />
 
 <br /><br />
 
